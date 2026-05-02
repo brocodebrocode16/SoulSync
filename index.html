@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SoulSync</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Primary">
+        <a class="brand" href="#home" aria-label="SoulSync home">
+          <span class="brand-mark">S</span>
+          <span>SoulSync</span>
+        </a>
+
+        <nav class="nav-links">
+          <a class="nav-link active" href="#home" data-view-link="home">
+            <span class="nav-icon" aria-hidden="true">⌂</span>
+            <span>Home</span>
+          </a>
+          <a class="nav-link" href="#searchInput" data-view-link="search">
+            <span class="nav-icon" aria-hidden="true">⌕</span>
+            <span>Search</span>
+          </a>
+          <a class="nav-link" href="#library" data-view-link="library">
+            <span class="nav-icon" aria-hidden="true">▤</span>
+            <span>Library</span>
+          </a>
+        </nav>
+
+        <section class="library-card" aria-label="Library summary">
+          <p class="eyebrow">Your Library</p>
+          <h2>Synced for every mood</h2>
+          <p id="libraryCount">Loading songs...</p>
+        </section>
+      </aside>
+
+      <main class="main-view" id="home">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Good listening</p>
+            <h1>SoulSync</h1>
+          </div>
+
+          <label class="search-box" for="searchInput">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="searchInput"
+              type="search"
+              placeholder="Search songs or artists"
+              autocomplete="off"
+            />
+          </label>
+        </header>
+
+        <section class="hero-panel" aria-label="Featured playlist">
+          <div class="hero-copy">
+            <p class="eyebrow">Featured Mix</p>
+            <h2>Music that moves with your day.</h2>
+            <p>
+              Browse curated sounds, jump between categories, and keep the
+              queue flowing with shuffle or repeat.
+            </p>
+            <button class="primary-action" id="playFeatured" type="button">
+              ▶ Play Trending
+            </button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </section>
+
+        <section class="content-section" id="searchResultsSection" hidden>
+          <div class="section-heading">
+            <h2>Search Results</h2>
+            <p id="resultCount"></p>
+          </div>
+          <div class="song-grid" id="searchResults"></div>
+        </section>
+
+        <section class="content-section" id="library">
+          <div class="section-heading">
+            <h2>Browse Categories</h2>
+            <p>Fresh picks across your favorite moods.</p>
+          </div>
+          <div id="categoryContainer"></div>
+        </section>
+      </main>
+    </div>
+
+    <footer class="player" aria-label="Music player">
+      <audio id="audioPlayer" preload="metadata"></audio>
+
+      <div class="now-playing">
+        <img id="playerCover" src="" alt="" />
+        <div>
+          <h2 id="playerTitle">Select a song</h2>
+          <p id="playerArtist">SoulSync</p>
+        </div>
+      </div>
+
+      <div class="transport">
+        <div class="control-row">
+          <button class="icon-button" id="shuffleBtn" type="button" aria-label="Shuffle">
+            ⇄
+          </button>
+          <button class="icon-button" id="prevBtn" type="button" aria-label="Previous song">
+            ‹
+          </button>
+          <button class="play-button" id="playPauseBtn" type="button" aria-label="Play">
+            ▶
+          </button>
+          <button class="icon-button" id="nextBtn" type="button" aria-label="Next song">
+            ›
+          </button>
+          <button class="icon-button" id="repeatBtn" type="button" aria-label="Repeat off">
+            ↻
+          </button>
+        </div>
+
+        <div class="timeline">
+          <span id="currentTime">0:00</span>
+          <input
+            id="seekBar"
+            type="range"
+            min="0"
+            max="100"
+            value="0"
+            step="0.1"
+            aria-label="Seek"
+          />
+          <span id="totalTime">0:00</span>
+        </div>
+      </div>
+
+      <div class="volume-control">
+        <span aria-hidden="true">▸</span>
+        <input
+          id="volumeSlider"
+          type="range"
+          min="0"
+          max="1"
+          value="0.8"
+          step="0.01"
+          aria-label="Volume"
+        />
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

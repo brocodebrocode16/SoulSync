@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Neon Pulse",
+    "artist": "Aarav Lane",
+    "category": "Trending",
+    "file": "music/neon-pulse.wav",
+    "cover": "images/neon-pulse.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Velvet Drive",
+    "artist": "Mira Sol",
+    "category": "Trending",
+    "file": "music/velvet-drive.wav",
+    "cover": "images/velvet-drive.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Moonlit Drift",
+    "artist": "Noor Echo",
+    "category": "Chill",
+    "file": "music/moonlit-drift.wav",
+    "cover": "images/moonlit-drift.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Rainroom",
+    "artist": "Sia Verma",
+    "category": "Chill",
+    "file": "music/rainroom.wav",
+    "cover": "images/rainroom.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Runway Heat",
+    "artist": "Kairo Beats",
+    "category": "Workout",
+    "file": "music/runway-heat.wav",
+    "cover": "images/runway-heat.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Iron Steps",
+    "artist": "Veda Knox",
+    "category": "Workout",
+    "file": "music/iron-steps.wav",
+    "cover": "images/iron-steps.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Jaipur Lights",
+    "artist": "Rishi Raag",
+    "category": "Indian",
+    "file": "music/jaipur-lights.wav",
+    "cover": "images/jaipur-lights.svg",
+    "duration": "0:18"
+  },
+  {
+    "title": "Monsoon Tabla",
+    "artist": "Anika Sen",
+    "category": "Indian",
+    "file": "music/monsoon-tabla.wav",
+    "cover": "images/monsoon-tabla.svg",
+    "duration": "0:18"
+  }
+]

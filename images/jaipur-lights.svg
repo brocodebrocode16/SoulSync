@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">Jaipur Lights cover</title>
+  <rect width="400" height="400" fill="#351b2a"/>
+  <path d="M72 290h256V162l-64-48-64 48-64-48-64 48z" fill="#ff9f45"/>
+  <path d="M104 290v-74h48v74M176 290v-94h48v94M248 290v-74h48v74" fill="#351b2a"/>
+  <path d="M70 320h260" stroke="#1ed760" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="200" cy="78" r="28" fill="#ffc857"/>
+</svg>

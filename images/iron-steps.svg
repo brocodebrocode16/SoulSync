@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+  <title id="title">Iron Steps cover</title>
+  <rect width="400" height="400" fill="#14171d"/>
+  <path d="M96 266h208M116 220h168M136 174h128M156 128h88" stroke="#f7f8fb" stroke-width="24" stroke-linecap="round"/>
+  <path d="M96 306h208" stroke="#1ed760" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="200" cy="82" r="28" fill="#ff5f7e"/>
+</svg>
